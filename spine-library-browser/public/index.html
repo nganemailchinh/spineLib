@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spine Library Browser</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="mark">S</div>
+          <div>
+            <h1>Spine Library</h1>
+            <p id="rootLabel">...</p>
+          </div>
+        </div>
+
+        <div class="searchBox">
+          <i data-lucide="search"></i>
+          <input id="searchInput" type="search" placeholder="Tim nhieu tu: naruto boss fx..." autocomplete="off" />
+        </div>
+
+        <section class="filterBlock">
+          <div class="filterTitle">Loai</div>
+          <div id="typeFilters" class="filterList"></div>
+        </section>
+
+        <section class="filterBlock">
+          <div class="filterTitle">Version</div>
+          <div id="versionFilters" class="filterList compact"></div>
+        </section>
+
+        <section class="filterBlock">
+          <div class="filterTitle">Tag cua toi</div>
+          <div id="userTagFilters" class="filterList compact"></div>
+        </section>
+
+        <section class="filterBlock grow">
+          <div class="filterTitle">Bo suu tap</div>
+          <div id="categoryFilters" class="filterList"></div>
+        </section>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="statusGroup">
+            <div id="statusText" class="statusText">Dang khoi dong...</div>
+            <div id="statsLine" class="statsLine"></div>
+          </div>
+          <div class="toolbar">
+            <select id="sortSelect" title="Sap xep">
+              <option value="name">Ten</option>
+              <option value="category">Bo suu tap</option>
+              <option value="type">Loai</option>
+              <option value="version">Version</option>
+              <option value="animations">Animation</option>
+            </select>
+            <button id="favoritesToggle" class="iconBtn" title="Chi hien muc da ghim" type="button">
+              <i data-lucide="star"></i>
+            </button>
+            <button id="rescanBtn" class="iconBtn" title="Quet lai thu vien" type="button">
+              <i data-lucide="refresh-cw"></i>
+            </button>
+          </div>
+        </header>
+
+        <div id="progressBar" class="progressBar"><span></span></div>
+
+        <section class="quickRow">
+          <div id="quickFilters" class="quickFilters"></div>
+          <div id="matchCount" class="matchCount"></div>
+        </section>
+
+        <section id="assetGrid" class="assetGrid" aria-live="polite"></section>
+      </main>
+
+      <aside id="detailPanel" class="detailPanel">
+        <div class="emptyDetail">
+          <i data-lucide="scan-eye"></i>
+          <span>Chon mot asset</span>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>

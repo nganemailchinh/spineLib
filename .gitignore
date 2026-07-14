@@ -1,0 +1,23 @@
+# Thong tin dang nhap va cau hinh rieng cua tung may
+rclone.conf
+duong-dan.txt
+
+# Chuong trinh nhi phan co the tai lai
+rclone.exe
+
+# Du lieu sinh ra khi tai va quet thu vien
+logs/
+SpineSource/
+spine-library-browser/.cache/
+
+# Thu muc phu thuoc va file tam
+node_modules/
+._extract_*/
+*.log
+*.tmp
+
+# Tep he thong va cau hinh workspace cuc bo
+.DS_Store
+Thumbs.db
+.agents/
+.codex/
